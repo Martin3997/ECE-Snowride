@@ -5,7 +5,7 @@ public class PrototypeCapacite {
 
     static final int INFINI = 1_000_000;   // capacite d'une piste (H36)
 
-    // ------------------------------------------------------------------ modele
+    // modele
     static class Point {
         final String id, nom;
         final int indice;
@@ -82,7 +82,7 @@ public class PrototypeCapacite {
         int cap(Liaison l) { return capacites.getOrDefault(l.id, l.capacite); }
     }
 
-    // ------------------------------------------------------------------ Dijkstra
+    // Dijkstra
     static List<Liaison> plusCourtChemin(Domaine d, Point a, Point b, Situation s) {
         int n = d.points.size();
         double[] dist = new double[n];
@@ -109,7 +109,7 @@ public class PrototypeCapacite {
         return chemin;
     }
 
-    // ------------------------------------------------------------------ affectation et indicateurs
+    //  affectation et indicateurs
     static class Rapport {
         Map<String, Double> charge = new LinkedHashMap<>();
         Map<String, Double> taux = new LinkedHashMap<>();
@@ -139,7 +139,7 @@ public class PrototypeCapacite {
         return r;
     }
 
-    // ------------------------------------------------------------------ Edmonds-Karp
+    // Edmonds-Karp
     /** Flot maximal de la source (origine des demandes) vers les cibles, puis coupe minimale. */
     static void flotMax(Domaine d, List<Demande> demandes, Situation s, Rapport r) {
         int n = d.points.size(), puits = n;
@@ -191,7 +191,7 @@ public class PrototypeCapacite {
         r.phi = flot;
     }
 
-    // ------------------------------------------------------------------ affichage
+    //  affichage
     static String pct(double t) { return String.format(Locale.FRANCE, "%.1f %%", t * 100); }
 
     static void tableauRemontees(Domaine d, Rapport r, Situation s) {
@@ -213,7 +213,7 @@ public class PrototypeCapacite {
         System.out.printf("%-42s %-16s %3s %10s %7s  %s%n", "Strategie", "Taux max", "Sat", "Attente", "Phi", "Coupe");
     }
 
-    // ------------------------------------------------------------------ programme principal
+    // programme principal
     public static void main(String[] args) {
         Domaine d = domaineD1();
         List<Demande> pointe = Arrays.asList(new Demande("A", "C", 1200), new Demande("A", "D", 500), new Demande("A", "E", 300));

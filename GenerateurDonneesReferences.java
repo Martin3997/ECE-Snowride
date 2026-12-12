@@ -25,7 +25,7 @@ import java.util.Set;
 import java.util.function.Consumer;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
-/** test **/
+
 /**
  * Génère les jeux de données SnowRide au format du livrable 3 et calcule les
  * résultats de référence du plan de tests.

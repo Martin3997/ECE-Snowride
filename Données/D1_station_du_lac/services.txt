@@ -1,0 +1,4 @@
+id;nom;type;point
+SV1;Sanitaires du Village;SANITAIRES;A
+SV2;Restaurant du Refuge;RESTAURANT;E
+SV3;Salle hors-sac de Mi-pente;SALLE_HORS_SAC;B

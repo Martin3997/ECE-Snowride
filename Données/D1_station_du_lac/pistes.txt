@@ -1,0 +1,8 @@
+id;nom;origine;destination;niveau;type;longueur;denivele;duree
+P1;Combe Rouge;C;B;ROUGE;ALPINE;2300;-600;7
+P2;Couloir Noir;C;B;NOIRE;ALPINE;1900;-600;5
+P3;Grande Bleue;B;A;BLEUE;ALPINE;2600;-600;9
+P4;Retour Vert;B;A;VERTE;ALPINE;3200;-600;14
+P5;Bleue du Col;D;E;BLEUE;ALPINE;1500;-300;6
+P6;Verte du Refuge;E;B;VERTE;ALPINE;900;-100;5
+P7;Rouge du Col;C;D;ROUGE;ALPINE;1200;-200;6

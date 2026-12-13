@@ -1,0 +1,2 @@
+nom=Station du Lac
+description=Domaine fictif nominal (5 points, 10 liaisons)

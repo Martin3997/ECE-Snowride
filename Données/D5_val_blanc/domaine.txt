@@ -1,0 +1,2 @@
+nom=Val Blanc
+description=Domaine moyen généré (40 points)

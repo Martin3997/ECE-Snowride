@@ -1,0 +1,7 @@
+id;nom;type;point
+S1;Sanitaires bas;SANITAIRES;V0_0
+S2;Restaurant mi-pente;RESTAURANT;V2_3
+S3;Restaurant sommet;RESTAURANT;V4_5
+S4;Salle hors-sac;SALLE_HORS_SAC;V2_6
+S5;Sanitaires sommet;SANITAIRES;V4_1
+S6;Poste de secours;SECOURS;V3_2

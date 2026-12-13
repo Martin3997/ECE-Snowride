@@ -1,0 +1,2 @@
+nom=Domaine Volumineux
+description=Domaine généré (500 points, 1000 liaisons) pour la performance

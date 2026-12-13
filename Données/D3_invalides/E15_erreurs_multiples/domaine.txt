@@ -1,0 +1,2 @@
+nom=Mini E15_erreurs_multiples
+description=Domaine de test : E15_erreurs_multiples

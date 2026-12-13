@@ -1,0 +1,2 @@
+nom=Mini E10_point_inexistant
+description=Domaine de test : E10_point_inexistant

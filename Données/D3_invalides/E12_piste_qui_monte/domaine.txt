@@ -1,0 +1,2 @@
+nom=Mini E12_piste_qui_monte
+description=Domaine de test : E12_piste_qui_monte

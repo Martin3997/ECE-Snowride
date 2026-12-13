@@ -1,0 +1,2 @@
+nom=Mini W01_altitudes_egales
+description=Domaine de test : W01_altitudes_egales

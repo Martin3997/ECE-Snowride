@@ -1,0 +1,2 @@
+nom=Mini M0_domaine_valide
+description=Domaine de test : M0_domaine_valide

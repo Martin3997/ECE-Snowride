@@ -1,0 +1,2 @@
+nom=Mini E13_remontee_qui_descend
+description=Domaine de test : E13_remontee_qui_descend

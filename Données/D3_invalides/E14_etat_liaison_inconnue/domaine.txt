@@ -1,0 +1,2 @@
+nom=Mini E14_etat_liaison_inconnue
+description=Domaine de test : E14_etat_liaison_inconnue

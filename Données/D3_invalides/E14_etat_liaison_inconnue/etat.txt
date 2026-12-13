@@ -1,0 +1,2 @@
+idLiaison;etat;motif
+P99;FERMEE;Neige

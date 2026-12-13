@@ -1,0 +1,2 @@
+nom=Mini E11_origine_egale_destination
+description=Domaine de test : E11_origine_egale_destination

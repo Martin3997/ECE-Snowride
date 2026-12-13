@@ -1,0 +1,6 @@
+id;nom;altitude;basDeStation
+A;Village;1000;oui
+B;Mi-pente;1600;non
+C;Sommet Nord;2200;non
+D;Col;2000;non
+E;Refuge du Lac;1700;non

@@ -1,0 +1,4 @@
+origine;destination;debit
+A;C;1200
+A;D;500
+A;E;300

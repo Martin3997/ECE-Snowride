@@ -1,0 +1,4 @@
+id;nom;origine;destination;type;longueur;denivele;duree;attente;capacite
+R1;Télésiège Ouest;B1;PL;TELESIEGE;2000;500;7;3;1500
+R2;Télécabine Est;B2;CR;TELECABINE;2200;800;6;4;1800
+R3;Téléphérique du Plateau;PL;CR;TELEPHERIQUE;1500;300;5;5;800

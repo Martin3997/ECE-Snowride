@@ -1,0 +1,4 @@
+id;nom;type;point
+S1;Sanitaires du Chalet;SANITAIRES;IS
+S2;Restaurant du Chalet;RESTAURANT;IS
+S3;Restaurant de la Crête;RESTAURANT;CR

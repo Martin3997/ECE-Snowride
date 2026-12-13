@@ -1,0 +1,9 @@
+id;nom;altitude;basDeStation
+B1;Gare Ouest;1000;oui
+B2;Gare Est;1000;oui
+PL;Plateau;1500;non
+CR;Crête;1800;non
+CU;Cuvette;1300;non
+IS;Chalet isolé;1400;non
+C1;Col haut;1900;non
+C2;Col bas;1900;non

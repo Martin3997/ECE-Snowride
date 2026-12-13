@@ -1,0 +1,7 @@
+id;nom;origine;destination;niveau;type;longueur;denivele;duree
+P1;Bleue du Plateau;PL;B1;BLEUE;ALPINE;2600;-500;8
+P2;Bleue du Plateau bis;PL;B1;BLEUE;ALPINE;2600;-500;8
+P3;Verte de la Crête;CR;B2;VERTE;ALPINE;4200;-800;12
+P4;Noire de la Crête;CR;PL;NOIRE;ALPINE;1400;-300;4
+P5;Verte de la Cuvette;PL;CU;VERTE;ALPINE;900;-200;3
+P6;Plate du Col;C1;C2;ROUGE;ALPINE;800;0;5

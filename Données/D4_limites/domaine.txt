@@ -1,0 +1,2 @@
+nom=Domaine Limites
+description=Cas limites : multigraphe, 2 bas de station, puits, composantes, point isolé, piste plate

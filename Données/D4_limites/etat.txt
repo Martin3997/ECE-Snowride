@@ -1,0 +1,2 @@
+idLiaison;etat;motif
+P4;FERMEE;Avalanche

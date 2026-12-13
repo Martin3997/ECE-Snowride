@@ -1,0 +1,2 @@
+nom=Mini E06_etat_inconnu
+description=Domaine de test : E06_etat_inconnu

@@ -1,0 +1,4 @@
+id;nom;altitude;basDeStation
+A;Bas;1000;oui
+B;Milieu;abc;non
+C;Haut;1800;non

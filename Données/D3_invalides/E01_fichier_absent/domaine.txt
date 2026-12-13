@@ -1,0 +1,2 @@
+nom=Mini E01
+description=points.txt absent

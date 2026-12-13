@@ -1,0 +1,2 @@
+nom=Mini E03_valeur_non_numerique
+description=Domaine de test : E03_valeur_non_numerique

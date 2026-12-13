@@ -1,0 +1,2 @@
+nom=Mini E07_capacite_absente
+description=Domaine de test : E07_capacite_absente

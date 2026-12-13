@@ -1,0 +1,2 @@
+nom=Mini E09_identifiant_double
+description=Domaine de test : E09_identifiant_double

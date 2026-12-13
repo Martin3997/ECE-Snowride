@@ -1,0 +1,2 @@
+nom=Mini E05_niveau_inconnu
+description=Domaine de test : E05_niveau_inconnu

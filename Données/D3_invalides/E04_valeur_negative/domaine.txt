@@ -1,0 +1,2 @@
+nom=Mini E04_valeur_negative
+description=Domaine de test : E04_valeur_negative

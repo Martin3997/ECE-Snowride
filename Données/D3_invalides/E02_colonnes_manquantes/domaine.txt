@@ -1,0 +1,2 @@
+nom=Mini E02_colonnes_manquantes
+description=Domaine de test : E02_colonnes_manquantes

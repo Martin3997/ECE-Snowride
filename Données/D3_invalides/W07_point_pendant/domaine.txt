@@ -1,0 +1,2 @@
+nom=Mini W07_point_pendant
+description=Domaine de test : W07_point_pendant

@@ -1,0 +1,4 @@
+id;nom;origine;destination;niveau;type;longueur;denivele;duree
+P1;Piste Rouge;C;A;ROUGE;ALPINE;2500;-800;9
+P2;Piste Bleue;B;A;BLEUE;ALPINE;1500;-500;6
+P3;Piste du Replat;B;D;VERTE;ALPINE;800;-300;4

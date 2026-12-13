@@ -1,0 +1,2 @@
+nom=Mini W05_aucun_bas_de_station
+description=Domaine de test : W05_aucun_bas_de_station

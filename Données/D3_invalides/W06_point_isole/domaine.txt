@@ -1,0 +1,2 @@
+nom=Mini W06_point_isole
+description=Domaine de test : W06_point_isole

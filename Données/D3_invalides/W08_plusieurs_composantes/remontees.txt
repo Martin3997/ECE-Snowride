@@ -1,0 +1,4 @@
+id;nom;origine;destination;type;longueur;denivele;duree;attente;capacite
+R1;Télésiège;A;B;TELESIEGE;1000;500;5;2;1500
+R2;Télécabine;B;C;TELECABINE;800;300;4;2;1200
+R3;Remontée Fond;F;D;TELESKI;1100;400;5;2;900

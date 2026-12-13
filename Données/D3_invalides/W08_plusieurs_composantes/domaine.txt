@@ -1,0 +1,2 @@
+nom=Mini W08_plusieurs_composantes
+description=Domaine de test : W08_plusieurs_composantes

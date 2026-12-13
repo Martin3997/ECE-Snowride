@@ -1,0 +1,2 @@
+nom=Mini W04_capacite_hors_plage
+description=Domaine de test : W04_capacite_hors_plage
